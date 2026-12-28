@@ -1,0 +1,11 @@
+{
+  "version_code": 4,
+  "version_name": "2.3.0",
+  "apk_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.3.0.apk",
+  "apk_mirror_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.3.0.apk",
+  "sha256": "c57dc20e33b981d9c2cd716049d4d46ea1fe3fa404161e16af18a9afc73b31c2",
+  "size_bytes": 1455735,
+  "changelog": "- 新增 App 内自动检查更新与后台新版本通知\n- 支持进度条下载新版 APK、SHA-256 校验与一键调起系统安装器覆盖升级\n- 内置 raw.githubusercontent.com 与 jsDelivr CDN 双线路检测\n- 含 v2.2 全部特性：App 内置阅读零外跳、卡片放大精读、要点/词条单独点击拆解、左右划切榜、跨刷新已读去重、DeepSeek 官方控制台助手",
+  "published_at": "2026-12-28T12:37:22Z",
+  "force": false
+}
