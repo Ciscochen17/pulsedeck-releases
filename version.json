@@ -1,11 +1,11 @@
 {
-  "version_code": 5,
-  "version_name": "2.4.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.4.0.apk",
-  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.4.0.apk",
-  "sha256": "c2f0f1fbd968b934372c2523cfaac90256a41987f4e4c3e74eb98a95346fe535",
-  "size_bytes": 1529419,
-  "changelog": "1. 修复进入「刷卡」页自动连续刷空卡片的问题（冻结当前榜单队列快照 + 1.8秒真实阅读停留去重，并自动恢复此前误标已读的卡片）\n2. 修复 DeepSeek 登录配置页空白问题（补齐 WebView 尺寸/三方 Cookie/存储支持，新增系统浏览器一键登录复制返回自动识别填入 + 直接粘贴零 Token 校验）\n3. 全新「全平台原文·热评·跨平台路由总入口」：点开任意卡片直达不删减完整长文与真实社区热评（直连 V2EX/B站/少数派/HN/GitHub README与Issues/36氪/虎嗅/IT之家/论文全文），顶部支持一键路由到知乎/B站/V2EX/GitHub/全网资讯同题讨论，知乎支持持久登录态与一键提取已展开长回答",
-  "published_at": "2026-12-29T00:55:55Z",
+  "version_code": 6,
+  "version_name": "2.5.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.5.0.apk",
+  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.5.0.apk",
+  "sha256": "dbe6f76bf54b2e3f0e4b240f2704b59a9ad3673fa25ec9aea048248895c16531",
+  "size_bytes": 1562187,
+  "changelog": "• 卡片完整展示：固定头部与底栏操作区，正文区独立滚动，杜绝文字截断或按钮被顶出屏幕\n• 全文与热评预缓存：拉取卡片时即批量预缓存完整原文与社区热评到 SQLite，点开秒读不转圈\n• 修复 36氪 & 知乎：36氪接入全长文章源（50 篇深度原文 + 实时快讯容灾）；知乎接入热榜 JSON（附完整问题详情与热度）+ 桌面端容灾，并补齐多源容灾\n• 分来源浏览：顶部新增「主题⇄ / 来源⇄」切换按钮，动态列出全部在线平台与条数\n• 无限分页预加载：解除 50 张上限，刷卡流按每页 20 张无缝预加载下一页，发现页同步解除上限\n• 移除 App 内 DeepSeek 登录，新增「余额与每日花销」面板：直连官方实时余额、峰谷计费状态、今日花销/Token/调用次数、近 7 日花销柱状图与按功能拆分，模型升级为官方现役 deepseek-flash / deepseek-v4-pro\n• AI 问答与 Agent 记忆反思升级：优化阅读助教 Prompt 并召回历史相关笔记；新增短期问答缓冲区，累计满 N 条（4/6/10，默认 6）统一交由 LLM 反思提炼高价值洞察",
+  "published_at": "2026-12-29T01:22:00Z",
   "force": false
 }
