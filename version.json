@@ -1,11 +1,11 @@
 {
-  "version_code": 6,
-  "version_name": "2.5.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.5.0.apk",
-  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.5.0.apk",
-  "sha256": "dbe6f76bf54b2e3f0e4b240f2704b59a9ad3673fa25ec9aea048248895c16531",
-  "size_bytes": 1562187,
-  "changelog": "• 卡片完整展示：固定头部与底栏操作区，正文区独立滚动，杜绝文字截断或按钮被顶出屏幕\n• 全文与热评预缓存：拉取卡片时即批量预缓存完整原文与社区热评到 SQLite，点开秒读不转圈\n• 修复 36氪 & 知乎：36氪接入全长文章源（50 篇深度原文 + 实时快讯容灾）；知乎接入热榜 JSON（附完整问题详情与热度）+ 桌面端容灾，并补齐多源容灾\n• 分来源浏览：顶部新增「主题⇄ / 来源⇄」切换按钮，动态列出全部在线平台与条数\n• 无限分页预加载：解除 50 张上限，刷卡流按每页 20 张无缝预加载下一页，发现页同步解除上限\n• 移除 App 内 DeepSeek 登录，新增「余额与每日花销」面板：直连官方实时余额、峰谷计费状态、今日花销/Token/调用次数、近 7 日花销柱状图与按功能拆分，模型升级为官方现役 deepseek-flash / deepseek-v4-pro\n• AI 问答与 Agent 记忆反思升级：优化阅读助教 Prompt 并召回历史相关笔记；新增短期问答缓冲区，累计满 N 条（4/6/10，默认 6）统一交由 LLM 反思提炼高价值洞察",
-  "published_at": "2026-12-29T01:22:00Z",
+  "version_code": 7,
+  "version_name": "2.5.1",
+  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.5.1.apk",
+  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.5.1.apk",
+  "sha256": "8e8e53029027c3845b6cffeef29c1f5612a18ebd49426da5e7efa46bf5adcff0",
+  "size_bytes": 1594955,
+  "changelog": "• 优化卡片上下翻页手感：将 VerticalPager 翻页阈值降至 16% 并配合轻快弹簧动效，仅在卡片内容实际超出屏幕时启用内层滚动，常规卡片一划秒翻\n• 长词条与核心要点完整展示：移除要点行数截断，放宽摘要与标题截取上限，提升 DeepSeek 词条拆解/问答输出上限；点开被省略的长要点时自动匹配预缓存原文补全完整段落\n• 问 AI 对话本地持久化：新增 SQLite chat_sessions 表，返回/关闭/重启 App 后再次点进同一卡片、链接或笔记会自动恢复完整历史对话，支持顶部一键清空与多行输入\n• 支持 Markdown 格式渲染：新增 Compose 原生 MarkdownText（标题、粗斜体、删除线、行内/多行代码块与一键复制、列表、引用、表格、链接及长按选中复制），覆盖问 AI、词条精读与洞察笔记\n• 问 AI 与词条精读抽屉防误触收起：改用高屏自定义抽屉，正文滚动与下拉收起手势彻底解耦，仅顶部抓手/标题区响应阻尼下拉收起（165dp 阈值 / 1900px/s 速度）",
+  "published_at": "2026-12-29T01:50:53Z",
   "force": false
 }
