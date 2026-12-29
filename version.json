@@ -1,11 +1,11 @@
 {
-  "version_code": 9,
-  "version_name": "2.7.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.7.0.apk",
-  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.7.0.apk",
-  "sha256": "f235969b04a4317aa1149dca8745b0dbd446ab03305816223bbae1bd0f668d82",
-  "size_bytes": 1552227,
-  "changelog": "v2.7.0（Build 9）关闭引流入口 · 卡内全量原生呈现 · 免重装规则热更新：\n- 彻底关闭「完整版在 App 内 / 原文·热评 / 原站」及放大按钮等引流跳转入口，移除卡片与词条拆解页所有引导跳页文案\n- 卡片直接无损呈现全部原生内容：移除高赞回答与评论的 220/260 字截断和 5 行省略，直接读取 SQLite article_cache 在卡内排版完整正文、知乎高赞首答及 IT之家/V2EX/B站/少数派/HN 精选热评（超长内容仅在自然段落原地折叠，零跳转、零信息损失）；后台预抓完成即实时刷新当前卡片\n- 底部固定操作栏改为「问 AI」+「下一条 ↓」，长文阅读也能一键切下一张\n- 新增免重装热更新规则引擎（HotRulesConfig / rules.json）：今后过滤词、黑名单节点、RSS 源地址与 DeepSeek 提炼提示词均可在不重新安装 APK、不触发系统安装审核的情况下静默生效",
-  "published_at": "2026-12-29T05:59:25Z",
+  "version_code": 10,
+  "version_name": "2.7.1",
+  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.7.1.apk",
+  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.7.1.apk",
+  "sha256": "621de3d5d28255d6ddfc761e09437c08adca3a9ae452a9c8f3b1ebf0cca7b8ca",
+  "size_bytes": 1568611,
+  "changelog": "v2.7.1（Build 10）修复知乎分享链接触发 403 问题：\n- 若分享文案自带正文（>=80字），立即直接载入为可用状态，绝不再因站点 403 丢弃已有内容\n- 知乎问答链接优先查询本地 SQLite article_cache、公开移动端热榜 SSR（m.zhihu.com/hot，严格按 question.id / answer.id 匹配）及 uapis.cn 热榜问题背景\n- 对仍受知乎 403 限制的非热榜/专栏页面给出明确说明，并在问 AI 对话框新增一键「从剪贴板填入」按钮",
+  "published_at": "2026-12-29T06:10:04Z",
   "force": false
 }
