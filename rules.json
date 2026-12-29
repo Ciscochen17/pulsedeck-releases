@@ -1,0 +1,28 @@
+{
+  "rules_version": 1,
+  "updated_at": "2026-12-29T05:55:00Z",
+  "description": "PulseDeck 免重装热更新规则包：过滤词、节点黑名单、RSS 源地址与 DeepSeek 提炼提示词均可在不重新安装 APK 的情况下即时生效。",
+  "extra_drop_keywords": {
+    "all": [],
+    "zhihu": [],
+    "36kr": [],
+    "huxiu": [],
+    "ithome": [],
+    "sspai": [],
+    "v2ex": [],
+    "bilibili": [],
+    "baidu": [],
+    "hn": [],
+    "theverge": [],
+    "gnews_cn": []
+  },
+  "extra_tech_keywords": [],
+  "extra_public_event_keywords": [],
+  "extra_v2ex_drop_nodes": [],
+  "extra_bili_drop_tnames": [],
+  "extra_low_value_comments": [],
+  "feed_url_overrides": {
+    "gnews_cn": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+  },
+  "card_distill_prompt_override": ""
+}
