@@ -1,11 +1,11 @@
 {
-  "version_code": 7,
-  "version_name": "2.5.1",
-  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.5.1.apk",
-  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.5.1.apk",
-  "sha256": "8e8e53029027c3845b6cffeef29c1f5612a18ebd49426da5e7efa46bf5adcff0",
-  "size_bytes": 1594955,
-  "changelog": "• 优化卡片上下翻页手感：将 VerticalPager 翻页阈值降至 16% 并配合轻快弹簧动效，仅在卡片内容实际超出屏幕时启用内层滚动，常规卡片一划秒翻\n• 长词条与核心要点完整展示：移除要点行数截断，放宽摘要与标题截取上限，提升 DeepSeek 词条拆解/问答输出上限；点开被省略的长要点时自动匹配预缓存原文补全完整段落\n• 问 AI 对话本地持久化：新增 SQLite chat_sessions 表，返回/关闭/重启 App 后再次点进同一卡片、链接或笔记会自动恢复完整历史对话，支持顶部一键清空与多行输入\n• 支持 Markdown 格式渲染：新增 Compose 原生 MarkdownText（标题、粗斜体、删除线、行内/多行代码块与一键复制、列表、引用、表格、链接及长按选中复制），覆盖问 AI、词条精读与洞察笔记\n• 问 AI 与词条精读抽屉防误触收起：改用高屏自定义抽屉，正文滚动与下拉收起手势彻底解耦，仅顶部抓手/标题区响应阻尼下拉收起（165dp 阈值 / 1900px/s 速度）",
-  "published_at": "2026-12-29T01:50:53Z",
+  "version_code": 8,
+  "version_name": "2.6.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.6.0.apk",
+  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.6.0.apk",
+  "sha256": "28124bce82fb13e6846f363cf2a98a3aac048bc25457bd442d95277dbd0ccf7c",
+  "size_bytes": 1611339,
+  "changelog": "v2.6.0（Build 8）高信噪比社区提取与高赞回答直显：\n- 为 15 个社区新增专属信噪比提取器（CommunityExtractors）：按来源过滤营销软文/发债/情感灌水/剪辑杂项/空描述口号，剥离导语、角标、LaTeX 与推广尾注\n- 新增「高赞回答 / 精选热评」直显卡片区：知乎热榜 Top #1–#3 自动严格按 question.id 匹配完整高赞首答（零错配），IT之家接入真实热评接口，V2EX/B站/少数派/HN 预抓高赞观点直接上卡\n- 消除全部模板套话：重构 extractiveFallback、启用 2-gram 近重复去重与词边界匹配，Google News 切换为中文科技频道；提高 DeepSeek 提炼配额至 24 条并喂入原文摘录+高赞回答\n- 详情页 WebView 提取到的知乎回答永久写入本地 article_cache，避免重复提取",
+  "published_at": "2026-12-29T05:43:32Z",
   "force": false
 }
