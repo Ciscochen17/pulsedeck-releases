@@ -1,11 +1,11 @@
 {
-  "version_code": 11,
-  "version_name": "2.7.2",
-  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.7.2.apk",
-  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.7.2.apk",
-  "sha256": "10fbff9cc57dc3c2ff1487c79999ae1d9cabf6ba915a25dc6472d9c0d8206944",
-  "size_bytes": 1628251,
-  "changelog": "v2.7.2：合入独立会话内嵌知乎/36氪讨论阅读（设置页可启用知乎独立登录会话，不上传不落盘）；发现页新增「已过滤」审查列表，支持查看拦截评分与原因并一键放行回信息流。",
-  "published_at": "2026-12-30T03:42:47Z",
+  "version_code": 12,
+  "version_name": "2.7.3",
+  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.7.3.apk",
+  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.7.3.apk",
+  "sha256": "5b52248766243ab2b7b89ec975b0df2dc8ca576e39463bab387df13da4130cfb",
+  "size_bytes": 1677879,
+  "changelog": "v2.7.3：接入知乎官方数据开放平台 API（纯 Kotlin 直连，Access Secret 仅存本机）。「我的」页新增 Access Secret 配置、当日 /api/v1/quota 剩余额度面板与个人收藏夹浏览；热榜优先走官方通道（8h 同日缓存节流），自动及按需补齐 #4-#20 与分享链接的官方回答摘要（非全文/评论）；发现页支持知乎官方站内检索与排序并直连问 AI。",
+  "published_at": "2026-12-30T05:56:29Z",
   "force": false
 }
