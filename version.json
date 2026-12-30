@@ -1,11 +1,11 @@
 {
-  "version_code": 12,
-  "version_name": "2.7.3",
-  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.7.3.apk",
-  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.7.3.apk",
-  "sha256": "5b52248766243ab2b7b89ec975b0df2dc8ca576e39463bab387df13da4130cfb",
-  "size_bytes": 1677879,
-  "changelog": "v2.7.3：接入知乎官方数据开放平台 API（纯 Kotlin 直连，Access Secret 仅存本机）。「我的」页新增 Access Secret 配置、当日 /api/v1/quota 剩余额度面板与个人收藏夹浏览；热榜优先走官方通道（8h 同日缓存节流），自动及按需补齐 #4-#20 与分享链接的官方回答摘要（非全文/评论）；发现页支持知乎官方站内检索与排序并直连问 AI。",
-  "published_at": "2026-12-30T05:56:29Z",
+  "version_code": 13,
+  "version_name": "2.7.4",
+  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.7.4.apk",
+  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.7.4.apk",
+  "sha256": "fa8425319a5f9c9f4891d53b24897352bae92f27c54c4779932e70895aed74d8",
+  "size_bytes": 1815011,
+  "changelog": "v2.7.4：移除百度热搜、B站热门与无正文Google News；新增澎湃新闻、界面新闻、纽约时报中文、BBC中文、MIT科技评论、Ars Technica、Simon Willison、爱范儿与钛媒体，升级为 21 个权威报社与高信噪比全量正文源，并内置最新 21 源冷启动快照。同时优化虎嗅 RSS 规范地址（提速 ~5s）并修复爱范儿链接去重碰撞。",
+  "published_at": "2026-12-30T07:04:44Z",
   "force": false
 }
