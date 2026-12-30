@@ -1,11 +1,11 @@
 {
-  "version_code": 15,
-  "version_name": "2.8.1",
-  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.8.1.apk",
-  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.8.1.apk",
-  "sha256": "bceae4422138020bfeffef013b66079197ab059ec3f6bc37dcec03b477aae747",
-  "size_bytes": 1885027,
-  "changelog": "v2.8.1：在「AI 与前沿期刊」新增苏剑林「科学空间」博客（全库拓展至 34 源），并优化博客源缓存与动态计数展示。",
-  "published_at": "2026-12-30T08:50:34Z",
+  "version_code": 16,
+  "version_name": "2.8.2",
+  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.8.2.apk",
+  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.8.2.apk",
+  "sha256": "e82ea2a614cb17a5894992430f1a928909809e38bf5851ae3473cd6f90a61808",
+  "size_bytes": 2051651,
+  "changelog": "v2.8.2：新增 19 个顶级 AI 研究员、AI 实验室与硬核工程博客（Ahead of AI、Interconnects、Lil'Log、DeepMind、OpenAI、BAIR、Hugging Face Blog、美团技术、Cool Papers、Lei Mao、NVIDIA 等），全库拓展至 5 大分类 53 个可选信息源。",
+  "published_at": "2026-12-30T09:10:45Z",
   "force": false
 }
