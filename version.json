@@ -1,11 +1,11 @@
 {
-  "version_code": 10,
-  "version_name": "2.7.1",
-  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.7.1.apk",
-  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.7.1.apk",
-  "sha256": "621de3d5d28255d6ddfc761e09437c08adca3a9ae452a9c8f3b1ebf0cca7b8ca",
-  "size_bytes": 1568611,
-  "changelog": "v2.7.1（Build 10）修复知乎分享链接触发 403 问题：\n- 若分享文案自带正文（>=80字），立即直接载入为可用状态，绝不再因站点 403 丢弃已有内容\n- 知乎问答链接优先查询本地 SQLite article_cache、公开移动端热榜 SSR（m.zhihu.com/hot，严格按 question.id / answer.id 匹配）及 uapis.cn 热榜问题背景\n- 对仍受知乎 403 限制的非热榜/专栏页面给出明确说明，并在问 AI 对话框新增一键「从剪贴板填入」按钮",
-  "published_at": "2026-12-29T06:10:04Z",
+  "version_code": 11,
+  "version_name": "2.7.2",
+  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.7.2.apk",
+  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.7.2.apk",
+  "sha256": "10fbff9cc57dc3c2ff1487c79999ae1d9cabf6ba915a25dc6472d9c0d8206944",
+  "size_bytes": 1628251,
+  "changelog": "v2.7.2：合入独立会话内嵌知乎/36氪讨论阅读（设置页可启用知乎独立登录会话，不上传不落盘）；发现页新增「已过滤」审查列表，支持查看拦截评分与原因并一键放行回信息流。",
+  "published_at": "2026-12-30T03:42:47Z",
   "force": false
 }
