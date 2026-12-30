@@ -1,11 +1,11 @@
 {
-  "version_code": 13,
-  "version_name": "2.7.4",
-  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.7.4.apk",
-  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.7.4.apk",
-  "sha256": "fa8425319a5f9c9f4891d53b24897352bae92f27c54c4779932e70895aed74d8",
-  "size_bytes": 1815011,
-  "changelog": "v2.7.4：移除百度热搜、B站热门与无正文Google News；新增澎湃新闻、界面新闻、纽约时报中文、BBC中文、MIT科技评论、Ars Technica、Simon Willison、爱范儿与钛媒体，升级为 21 个权威报社与高信噪比全量正文源，并内置最新 21 源冷启动快照。同时优化虎嗅 RSS 规范地址（提速 ~5s）并修复爱范儿链接去重碰撞。",
-  "published_at": "2026-12-30T07:04:44Z",
+  "version_code": 14,
+  "version_name": "2.8.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.8.0.apk",
+  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.8.0.apk",
+  "sha256": "79ce974a407262445e893d085741c1cc97d9ab082792482a979b08950f3d119b",
+  "size_bytes": 1859767,
+  "changelog": "v2.8.0：移除知乎开放平台与卡内讨论等特殊模块，知乎回归纯热点源；拓展至 33 个权威报社、AI 期刊、工程博客与财经深度源，支持 5 大分类订阅开关与按类筛选浏览。",
+  "published_at": "2026-12-30T08:18:29Z",
   "force": false
 }
