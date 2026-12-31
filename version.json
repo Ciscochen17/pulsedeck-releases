@@ -1,11 +1,11 @@
 {
-  "version_code": 19,
-  "version_name": "2.8.5",
-  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.8.5.apk",
-  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.8.5.apk",
-  "sha256": "0f3b71bb499d9e255347643210c1fce6c701ec15e88de2dff5eadd33ec81588f",
+  "version_code": 20,
+  "version_name": "2.8.6",
+  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.8.6.apk",
+  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.8.6.apk",
+  "sha256": "cff8fefd8690b510fd8fb979c818096d276daf2191345184b73d3b1e85e9e4b6",
   "size_bytes": 2153011,
-  "changelog": "v2.8.5：全面重构「核心事实」提取与中译质量——取消生硬的固定字段限制、严格宁缺毋滥（无实质干货则不硬凑）、彻底过滤截断句/指代不明句/代码片段/作者署名/标签栏/水评等垃圾信息，并加入 AI/工程术语保护与多通道高可靠中译消除机翻腔；Web 端新增有 Key 时的无闪烁自动 DeepSeek 精炼。",
-  "published_at": "2026-12-31T09:02:47Z",
+  "changelog": "v2.8.6：全量 DeepSeek 请求切换为非思考模式（thinking: disabled，响应提速且更省 Token）；优化 AI 核心事实提炼时机，改为加载/刷新预提炼与阅读队列前置预热（翻卡前提前完成），阅读当前卡片时不再中途跳变。",
+  "published_at": "2026-12-31T09:34:26Z",
   "force": false
 }
