@@ -1,11 +1,11 @@
 {
-  "version_code": 18,
-  "version_name": "2.8.4",
-  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.8.4.apk",
-  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.8.4.apk",
-  "sha256": "418d1f32169aa61edfbda9aed8803459940b71c39066a1d163a7c547aac92881",
-  "size_bytes": 2178183,
-  "changelog": "v2.8.4：「核心事实」全面升级为 8 类场景专属维度拆解（论文看研究问题/核心创新/实验结论、开源看核心能力/技术特性、AI/工程/数码/商业/新闻/社区各有专属维度），并自动将所有英文核心事实翻译为简体中文（含标签胶囊展示与去噪清洗）。",
-  "published_at": "2026-12-31T08:29:58Z",
+  "version_code": 19,
+  "version_name": "2.8.5",
+  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.8.5.apk",
+  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.8.5.apk",
+  "sha256": "0f3b71bb499d9e255347643210c1fce6c701ec15e88de2dff5eadd33ec81588f",
+  "size_bytes": 2153011,
+  "changelog": "v2.8.5：全面重构「核心事实」提取与中译质量——取消生硬的固定字段限制、严格宁缺毋滥（无实质干货则不硬凑）、彻底过滤截断句/指代不明句/代码片段/作者署名/标签栏/水评等垃圾信息，并加入 AI/工程术语保护与多通道高可靠中译消除机翻腔；Web 端新增有 Key 时的无闪烁自动 DeepSeek 精炼。",
+  "published_at": "2026-12-31T09:02:47Z",
   "force": false
 }
