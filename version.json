@@ -1,11 +1,11 @@
 {
-  "version_code": 16,
-  "version_name": "2.8.2",
-  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.8.2.apk",
-  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.8.2.apk",
-  "sha256": "e82ea2a614cb17a5894992430f1a928909809e38bf5851ae3473cd6f90a61808",
-  "size_bytes": 2051651,
-  "changelog": "v2.8.2：新增 19 个顶级 AI 研究员、AI 实验室与硬核工程博客（Ahead of AI、Interconnects、Lil'Log、DeepMind、OpenAI、BAIR、Hugging Face Blog、美团技术、Cool Papers、Lei Mao、NVIDIA 等），全库拓展至 5 大分类 53 个可选信息源。",
-  "published_at": "2026-12-30T09:10:45Z",
+  "version_code": 17,
+  "version_name": "2.8.3",
+  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.8.3.apk",
+  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.8.3.apk",
+  "sha256": "3b364807d88cfb2e96b2472c8e3c9ebe5e4a7b7c0d13fdd070bc9aaa9bcf46bc",
+  "size_bytes": 2116943,
+  "changelog": "v2.8.3：新增 14 个高信噪比 AI 研究员与前沿实验室源（Karpathy、Tri Dao、Armin Ronacher、Mitchell Hashimoto、Jay Alammar、Max Woolf、Embrace The Red、Bounded Regret、Anthropic、Thinking Machines、Cursor、Cognition、Fireworks AI、Baseten），全库拓展至 5 大分类 67 个可选信息源，并修复现代 Tailwind 网页正文提取杂讯。",
+  "published_at": "2026-12-31T06:13:55Z",
   "force": false
 }
