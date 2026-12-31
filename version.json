@@ -1,11 +1,11 @@
 {
-  "version_code": 17,
-  "version_name": "2.8.3",
-  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.8.3.apk",
-  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.8.3.apk",
-  "sha256": "3b364807d88cfb2e96b2472c8e3c9ebe5e4a7b7c0d13fdd070bc9aaa9bcf46bc",
-  "size_bytes": 2116943,
-  "changelog": "v2.8.3：新增 14 个高信噪比 AI 研究员与前沿实验室源（Karpathy、Tri Dao、Armin Ronacher、Mitchell Hashimoto、Jay Alammar、Max Woolf、Embrace The Red、Bounded Regret、Anthropic、Thinking Machines、Cursor、Cognition、Fireworks AI、Baseten），全库拓展至 5 大分类 67 个可选信息源，并修复现代 Tailwind 网页正文提取杂讯。",
-  "published_at": "2026-12-31T06:13:55Z",
+  "version_code": 18,
+  "version_name": "2.8.4",
+  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.8.4.apk",
+  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.8.4.apk",
+  "sha256": "418d1f32169aa61edfbda9aed8803459940b71c39066a1d163a7c547aac92881",
+  "size_bytes": 2178183,
+  "changelog": "v2.8.4：「核心事实」全面升级为 8 类场景专属维度拆解（论文看研究问题/核心创新/实验结论、开源看核心能力/技术特性、AI/工程/数码/商业/新闻/社区各有专属维度），并自动将所有英文核心事实翻译为简体中文（含标签胶囊展示与去噪清洗）。",
+  "published_at": "2026-12-31T08:29:58Z",
   "force": false
 }
