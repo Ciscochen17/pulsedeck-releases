@@ -1,11 +1,11 @@
 {
-  "version_code": 21,
-  "version_name": "2.8.7",
-  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.8.7.apk",
-  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.8.7.apk",
-  "sha256": "17020409cee4f36b3f363c5b1d82917cd3e7ffa43f5e4fdacc794aafa5750bc9",
-  "size_bytes": 2180491,
-  "changelog": "v2.8.7：上线跨天防重复、阅读断点续读与动态增量插入（新增 N 条动态不打断当前阅读），并吸收 Horizon 降噪内核——分场景两段式去重合并、12 卡滑窗平台配额均衡、长文头-中-尾三段采样、72h 历史关联后续进展识别及分 Profile 0-10 AI 严选标尺。",
-  "published_at": "2027-01-02T02:11:35Z",
+  "version_code": 22,
+  "version_name": "2.8.8",
+  "apk_url": "https://cdn.jsdelivr.net/gh/Ciscochen17/pulsedeck-releases@main/releases/PulseDeck-v2.8.8.apk",
+  "apk_mirror_url": "https://raw.githubusercontent.com/Ciscochen17/pulsedeck-releases/main/releases/PulseDeck-v2.8.8.apk",
+  "sha256": "ee4e8c506f9361aba964f57adc0ea5fafdf5a6c5a264a407655f652a0aa03bc8",
+  "size_bytes": 2180507,
+  "changelog": "v2.8.8：应用正式更名为 Dive Into Community（保留原包名与全部本地数据，支持无损覆盖升级），并关闭 GitHub 定时自动发布任务。",
+  "published_at": "2027-01-02T03:44:38Z",
   "force": false
 }
